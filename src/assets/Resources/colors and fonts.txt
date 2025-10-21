@@ -1,0 +1,4 @@
+Primary color : B88E2F (Buttons and some fonts)
+Light color : FCF8F3
+Background : white 
+font : Poppins
